@@ -1082,4 +1082,5 @@ PRODUCT_PACKAGES += \
     com.xiaomi.zsl.nightmotionzslbanding \
     com.xiaomi.zsl.sr \
     libawcal \
-    libfsalgocal
+    libfsalgocal \
+    libtensorflowlite_touch_c

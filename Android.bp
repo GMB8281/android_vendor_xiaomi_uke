@@ -5959,3 +5959,27 @@ cc_prebuilt_library_shared {
     prefer: true,
     device_specific: true,
 }
+
+cc_prebuilt_library_shared {
+    name: "libtensorflowlite_touch_c",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libtensorflowlite_touch_c.so",
+            ],
+            shared_libs: [
+                "libm",
+                "liblog",
+                "libdl",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
